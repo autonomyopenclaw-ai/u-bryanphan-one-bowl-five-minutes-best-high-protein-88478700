@@ -13,11 +13,11 @@ def main() -> None:
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
 
-    # v1 draft: no-cook Greek yogurt bowl, high protein, everyday items.
+    # v2: sharpened flavor and craving; still no-cook, everyday items only.
     entry = (
-        "Stir peanut butter and honey into thick Greek yogurt, "
-        "top with crushed peanuts and dark chocolate chips: "
-        "a 40g-protein peanut butter cup bowl, no cooking."
+        "Swirl peanut butter and honey into thick Greek yogurt, crown "
+        "it with crushed peanuts and dark chocolate chips: a no-cook "
+        "40g-protein peanut-butter-cup bowl you'll crave nightly."
     )
 
     out_path = os.path.join(output_dir, "entry.txt")
